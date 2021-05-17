@@ -12,7 +12,7 @@ This is the repo for the work on Secure Payment Confirmation by the Web Payments
 ## Anticipated Deliverables
 
 * Specification (likely part of Payment Request API)
-* User Journeys
+* Test Suite
 * FAQ
 
 
