@@ -1,7 +1,8 @@
 This is the repo for the work on Secure Payment Confirmation by the Web Payments Working Group.
 
 * [Initial explainer](https://github.com/w3c/secure-payment-confirmation#readme)
-* [Scope and priorities](https://github.com/w3c/secure-payment-confirmation/blob/gh-pages/scope.md)
+* [Scope](https://github.com/w3c/secure-payment-confirmation/blob/gh-pages/scope.md)
+* [Requirements](https://github.com/w3c/secure-payment-confirmation/blob/gh-pages/requirements.md)
 
 ## Experiments
 
