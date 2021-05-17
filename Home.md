@@ -7,7 +7,7 @@ This is the repo for the work on Secure Payment Confirmation by the Web Payments
 ## Experiments
 
 * [Chrome origin trial v2 (until Sep 2021)](https://developer.chrome.com/origintrials/#/view_trial/2735936773627576321)
-* [Stripe experiment results (March 2021)](https://www.w3.org/2021/03/18-wpwg-minutes.html#t01)
+* [Stripe experiment results (reported March 2021)](https://www.w3.org/2021/03/18-wpwg-minutes.html#t01)
 
 ## Anticipated Deliverables
 
