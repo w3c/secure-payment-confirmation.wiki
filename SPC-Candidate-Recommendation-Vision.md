@@ -45,7 +45,9 @@ The specification has been reviewed (at least) by:
 
 In addition, because SPC depends heavily on Web Authentication / FIDO, there have been many discussions about features and interoperability among WPSIG and the Web Authentication WG.
 
+#### WebAuthn issues to close before version 1
 
+#### WebAuthn issues to close after version 1
 
 ### Horizontal Reviews
 
