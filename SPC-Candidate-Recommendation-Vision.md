@@ -40,7 +40,7 @@ In addition, because SPC depends heavily on Web Authentication / FIDO, there hav
 #### Accessibility 
 
 * APA [concluded](https://github.com/w3c/a11y-request/issues/14) there was no need to review the specification.
-* Subsequently, Ian Jacobs raised an issue ([127](https://github.com/w3c/secure-payment-confirmation/issues/127)) on icon accessibility and sought APA review; they [indicated satisfaction](https://github.com/w3c/secure-payment-confirmation/issues/127#issuecomment-1111067507).
+* Subsequently, Ian Jacobs raised an issue ([127](https://github.com/w3c/secure-payment-confirmation/issues/127)) on icon accessibility and sought APA review; APA [indicated satisfaction](https://github.com/w3c/secure-payment-confirmation/issues/127#issuecomment-1111067507).
 
 #### Technical Architecture Group
 
