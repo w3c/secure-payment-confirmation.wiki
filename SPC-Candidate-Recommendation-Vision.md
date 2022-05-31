@@ -48,7 +48,9 @@ In addition, because SPC depends heavily on Web Authentication / FIDO, there hav
 
 #### Privacy
 
-* 
+* A PING review resulted in a [set of privacy-related issues](https://github.com/w3cping/tracking-issues/issues?q=is%3Aissue+is%3Aopen+label%3As%3Asecure-payment-confirmation). All were resolved to the satisfaction of PING
+except where noted below.
+* [SPC issue 154](https://github.com/w3c/secure-payment-confirmation/issues/154) relates to the user's ability to override a relying parties desire for a credential to be usable both for login and payments. The Web Payments Working Group [suggests](https://github.com/w3c/secure-payment-confirmation/issues/154#issuecomment-1110994233) that this issue is best handled either by Web Authentication, or via CTAP, or some combination.
 
 #### Internationalization
 
