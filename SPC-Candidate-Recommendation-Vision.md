@@ -23,6 +23,10 @@ The WPWG has not found it necessary to liase with the Web Application Security W
 
 ## Issues
 
+### Before Version 1
+
+* TODO: Track remaining open issues.
+
 ### After Version 1
 
 * The Working Group continues to record issues and has identified some that they [do not expect to close in version 1](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) of the specification.
