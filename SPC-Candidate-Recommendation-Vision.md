@@ -23,6 +23,10 @@ The WPWG has not found it necessary to liase with the Web Application Security W
 
 ## Issues
 
+### After Version 1
+
+* The Working Group continues to record issues and has identified some that they [do not expect to close in version 1](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) of the specification.
+
 ## Wide Review
 
 Process: "must show that the specification has received [wide review](https://www.w3.org/2021/Process-20211102/#dfn-wide-review)."
@@ -33,7 +37,11 @@ The specification has been reviewed (at least) by:
 * Horizontal Groups
 * Other standards bodies (EMVCo)
 
+### Web Authentication Working Group
+
 In addition, because SPC depends heavily on Web Authentication / FIDO, there have been many discussions about features and interoperability among WPSIG and the Web Authentication WG.
+
+
 
 ### Horizontal Reviews
 
