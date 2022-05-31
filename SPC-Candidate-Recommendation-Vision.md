@@ -23,12 +23,33 @@ The WPWG has not found it necessary to liase with the Web Application Security W
 
 ## Issues
 
-## Horizontal Review
+## Wide Review
 
-### Not yet satisfied
+Process: "must show that the specification has received [wide review](https://www.w3.org/2021/Process-20211102/#dfn-wide-review)."
 
-### Satisfied
+The specification has been reviewed (at least) by:
 
-## Implementations
+* Implementers (Adyen, Stripe, Modirum)
+* Horizontal Groups
+* Other standards bodies (EMVCo)
+
+In addition, because SPC depends heavily on Web Authentication / FIDO, there have been many discussions about features and interoperability among WPSIG and the Web Authentication WG.
+
+### Horizontal Reviews
+
+#### Accessibility 
+
+* APA [concluded](https://github.com/w3c/a11y-request/issues/14) there was no need to review the specification.
+* However, Ian Jacobs raised an issue ([127](https://github.com/w3c/secure-payment-confirmation/issues/127))on icon accessibility and sought APA review; they [indicated satisfaction](https://github.com/w3c/secure-payment-confirmation/issues/127#issuecomment-1111067507).
+
+#### Technical Architecture Group
+
+* The TAG conducted a positive review of SPC; see [issue 675](https://github.com/w3ctag/design-reviews/issues/675#issuecomment-1039354818).
+
+
+
+## Implementation Experience
+
+Process: "must document how [adequate implementation experience](https://www.w3.org/2021/Process-20211102/#adequate-implementation) will be demonstrated"
 
 ## Test Suite
