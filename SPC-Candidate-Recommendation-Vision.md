@@ -66,6 +66,10 @@ except where noted below.
 
 #### Internationalization
 
+* The WPWG is aware of one internationalization issue ([93](https://github.com/w3c/secure-payment-confirmation/issues/93)) related to the ability to localize strings that are provided as input to the API and that are displayed in the user agent's transaction dialog. 
+* We anticipate an ECMAScript-level solution in the long term. In the short term, we have proposed as a backwards-compatible solution for displayable strings: each one is defined as a union of String and a Localizable (WebIDL) structure. Whether the Working Group publishes the Localizable structure definition in SPC or the I18N WG publishes a standalone specification that may be referenced by various Working Groups has yet to be determined.
+* We are awaiting replies from the I18N Working Group (who are themselves consulting with the TAG and others).
+
 #### Security
 
 * [Issue 14](https://github.com/w3c/security-request/issues/14) raised 7 September 2021; no responses so far.
