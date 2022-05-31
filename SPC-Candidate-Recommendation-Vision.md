@@ -46,7 +46,15 @@ In addition, because SPC depends heavily on Web Authentication / FIDO, there hav
 
 * The TAG conducted a positive review of SPC; see [issue 675](https://github.com/w3ctag/design-reviews/issues/675#issuecomment-1039354818).
 
+#### Privacy
 
+* 
+
+#### Internationalization
+
+#### Security
+
+* [Issue 14](https://github.com/w3c/security-request/issues/14) raised 7 September 2021; no responses so far.
 
 ## Implementation Experience
 
