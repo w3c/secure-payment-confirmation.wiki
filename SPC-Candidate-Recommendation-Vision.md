@@ -1,1 +1,5 @@
-Status: This is a very early draft plan for discussion. It represents no consensus.
+Status: This is a vision for what the Secure Payment Confirmation Candidate Recommendation could be. This vision does not (yet) represent any consensus.
+
+## Implementations
+
+## Issues
