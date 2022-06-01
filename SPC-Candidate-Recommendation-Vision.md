@@ -42,17 +42,14 @@ The specification has been reviewed (at least) by:
 
 ### Web Authentication Working Group
 
-In addition, because SPC depends heavily on Web Authentication / FIDO, there have been many discussions about features and interoperability among WPSIG and the Web Authentication WG.
+In addition, because SPC depends heavily on Web Authentication / FIDO, there have been many discussions about features and interoperability among WPSIG and the Web Authentication WG. Our goal is for SPC to remain aligned with Web Authentication and to move whatever functionality we can out of SPC into Web Authentication (see details in [SPC: From browser cache to FIDO/WebAuthn integration](https://docs.google.com/document/d/1h6xgrp0Rwe9b3xs3RYgJ-3SJEwqjLP7jRtAc6DmBFbk/edit)).
 
-#### WebAuthn issues to close before version 1
+#### Issues for ongoing discussion (not blocking v1 release)
 
-
-#### WebAuthn issues to close after version 1
-
-* [Issue 157](https://github.com/w3c/secure-payment-confirmation/issues/157): Consider separating the SPC powers of Third Party invocation and Payment display. See [SPC: From browser cache to FIDO/WebAuthn integration
-](https://docs.google.com/document/d/1h6xgrp0Rwe9b3xs3RYgJ-3SJEwqjLP7jRtAc6DmBFbk/edit) for details.
-* [Issue 152](https://github.com/w3c/secure-payment-confirmation/issues/154): is it possible for a user to downgrade a credential creation request?
 * [Issue 174](https://github.com/w3c/secure-payment-confirmation/issues/174): impact of synced credentials on SPC.
+* [Issue 157](https://github.com/w3c/secure-payment-confirmation/issues/157): consider separating the SPC powers of Third Party invocation and Payment display. See [SPC: From browser cache to FIDO/WebAuthn integration
+](https://docs.google.com/document/d/1h6xgrp0Rwe9b3xs3RYgJ-3SJEwqjLP7jRtAc6DmBFbk/edit) for details.
+* [Issue 154](https://github.com/w3c/secure-payment-confirmation/issues/154): is it possible for a user to downgrade a credential creation request?
 * [Issue 124](https://github.com/w3c/secure-payment-confirmation/issues/124): how do RPs determine when to enroll the user?
 * [Issue 12](https://github.com/w3c/secure-payment-confirmation/issues/12): support for roaming authenticators.
 
