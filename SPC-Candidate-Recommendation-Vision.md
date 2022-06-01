@@ -26,6 +26,11 @@ The WPWG has not found it necessary to liase with the Web Application Security W
 
 Process: "must document how [adequate implementation experience](https://www.w3.org/2021/Process-20211102/#adequate-implementation) will be demonstrated"
 
+* Chrome implementation
+* Pilots (Stripe, Adyen/Airbnb, Modirum)
+
+TODO: Determine whether we have a second browser implementation.
+
 ### Test Suite
 
 * [SPC test suite](https://wpt.fyi/results/secure-payment-confirmation?label=master&label=experimental&aligned)
