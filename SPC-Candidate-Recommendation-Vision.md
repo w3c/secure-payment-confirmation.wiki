@@ -39,16 +39,6 @@ TODO: Determine whether we have a second browser implementation.
 
 TODO: Identify any at CR.
 
-## Issues
-
-### Before Version 1
-
-TODO: Track remaining [open issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+-label%3A%22after-v1%22) not covered below under Wide Review. In particular: 172, 184, and 187.
-
-### After Version 1
-
-* The Working Group continues to record issues and has identified some that they [do not expect to close in version 1](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) of the specification.
-
 ## Wide Review
 
 Process: "must show that the specification has received [wide review](https://www.w3.org/2021/Process-20211102/#dfn-wide-review)."
@@ -58,6 +48,18 @@ The specification has been reviewed (at least) by:
 * W3C Horizontal Groups
 * Payment Service Providers (Adyen, Stripe, Modirum)
 * Other standards bodies (EMVCo)
+
+### General Issues
+
+#### Before Version 1
+
+TODO: Track remaining [open issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+-label%3A%22after-v1%22) not covered below under Wide Review. In particular: 172, 184, and 187.
+
+#### After Version 1
+
+* The Working Group continues to record issues and has identified some that they [do not expect to close in version 1](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+label%3Aafter-v1) of the specification.
+
+
 
 ### Web Authentication Working Group
 
