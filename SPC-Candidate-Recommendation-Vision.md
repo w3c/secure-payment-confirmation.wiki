@@ -1,6 +1,6 @@
 Status: This is a vision for Secure Payment Confirmation (SPC) at Candidate Recommendation. This document does not (yet) represent any consensus. Questions? <ij@w3.org>.
 
-Note that process requirements to advance to CR are described in [section 6.3.7](https://www.w3.org/2021/Process-20211102/#transition-cr) of the W3C Process Document.
+W3C Process requirements to advance to CR are described in [section 6.3.7](https://www.w3.org/2021/Process-20211102/#transition-cr) of the W3C Process Document.
 
 ## Requirements
 
