@@ -24,7 +24,7 @@ The WPWG has not found it necessary to liase with the Web Application Security W
 
 ### Before Version 1
 
-* TODO: Track remaining open issues.
+TODO: Track remaining [open issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+-label%3A%22after-v1%22) not covered below under Wide Review. In particular: 172, 184, and 187.
 
 ### After Version 1
 
@@ -36,8 +36,8 @@ Process: "must show that the specification has received [wide review](https://ww
 
 The specification has been reviewed (at least) by:
 
-* Implementers (Adyen, Stripe, Modirum)
-* Horizontal Groups
+* W3C Horizontal Groups
+* Payment Service Providers (Adyen, Stripe, Modirum)
 * Other standards bodies (EMVCo)
 
 ### Web Authentication Working Group
@@ -46,7 +46,15 @@ In addition, because SPC depends heavily on Web Authentication / FIDO, there hav
 
 #### WebAuthn issues to close before version 1
 
+
 #### WebAuthn issues to close after version 1
+
+* [Issue 157](https://github.com/w3c/secure-payment-confirmation/issues/157): Consider separating the SPC powers of Third Party invocation and Payment display. See [SPC: From browser cache to FIDO/WebAuthn integration
+](https://docs.google.com/document/d/1h6xgrp0Rwe9b3xs3RYgJ-3SJEwqjLP7jRtAc6DmBFbk/edit) for details.
+* [Issue 152](https://github.com/w3c/secure-payment-confirmation/issues/154): is it possible for a user to downgrade a credential creation request?
+* [Issue 174](https://github.com/w3c/secure-payment-confirmation/issues/174): impact of synced credentials on SPC.
+* [Issue 124](https://github.com/w3c/secure-payment-confirmation/issues/124): how do RPs determine when to enroll the user?
+* [Issue 12](https://github.com/w3c/secure-payment-confirmation/issues/12): support for roaming authenticators.
 
 ### Horizontal Reviews
 
