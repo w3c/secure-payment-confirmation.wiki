@@ -20,6 +20,20 @@ The [Working Group Charter](https://www.w3.org/Payments/WG/charter-201912.html#c
 
 The WPWG has not found it necessary to liase with the Web Application Security WG or ISO TC 68. For that reason, in the [proposed charter (2021)](https://www.w3.org/Payments/WG/charter-2021.html), we removed the ISO TC 68 liaison.
 
+## Implementation
+
+### Experience
+
+Process: "must document how [adequate implementation experience](https://www.w3.org/2021/Process-20211102/#adequate-implementation) will be demonstrated"
+
+### Test Suite
+
+* [SPC test suite](https://wpt.fyi/results/secure-payment-confirmation?label=master&label=experimental&aligned)
+
+### Features at Risk
+
+TODO: Identify any at CR.
+
 ## Issues
 
 ### Before Version 1
@@ -79,9 +93,3 @@ except where noted below.
 #### Security
 
 * [Issue 14](https://github.com/w3c/security-request/issues/14) raised 7 September 2021; no responses so far.
-
-## Implementation Experience
-
-Process: "must document how [adequate implementation experience](https://www.w3.org/2021/Process-20211102/#adequate-implementation) will be demonstrated"
-
-## Test Suite
