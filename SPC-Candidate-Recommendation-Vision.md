@@ -15,11 +15,10 @@ Process: "must document changes to dependencies during the development of the sp
 The [Working Group Charter](https://www.w3.org/Payments/WG/charter-201912.html#coordination) names groups for coordination. The Working Group has liaised on a regular basis with these: 
 
 * Web Authentication WG
-* Web Payment Security IG
-* EMVCo (especially their 3-D Secure Working Group)
+* Web Payment Security IG, including both the FIDO Alliance and EMVCo (especially their 3-D Secure Working Group)
 * Various open banking API organizations: Open Banking UK, Berlin Group, and STET.
 
-The WPWG has not found it necessary to liase with the Web Application Security WG or ISO TC 68.
+The WPWG has not found it necessary to liase with the Web Application Security WG or ISO TC 68. For that reason, in the [proposed charter (2021)](https://www.w3.org/Payments/WG/charter-2021.html), we removed the ISO TC 68 liaison.
 
 ## Issues
 
