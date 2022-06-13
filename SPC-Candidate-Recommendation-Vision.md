@@ -26,7 +26,7 @@ The WPWG has not found it necessary to liase with the Web Application Security W
 
 Process: "must document how [adequate implementation experience](https://www.w3.org/2021/Process-20211102/#adequate-implementation) will be demonstrated"
 
-* Chrome implementation
+* Chrome implementation (MacOS, Windows; anticipate Android once discoverable credentials are supported on that platform).
 * Pilots (Stripe, Adyen/Airbnb, Modirum)
 
 TODO: Determine whether we have a second browser implementation.
