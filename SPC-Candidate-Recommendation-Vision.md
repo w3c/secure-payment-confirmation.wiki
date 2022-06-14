@@ -8,8 +8,6 @@ Process: "must show that the specification has met all [Working Group](https://w
 
 See the [SPC Requirements Evaluation at Candidate Recommendation](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Requirements-Evaluation-at-Candidate-Recommendation)
 
-TODO: Evaluate SPC against the Working Group's [requirements](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md).
-
 ## Dependencies
 
 Process: "must document changes to dependencies during the development of the specification." 
