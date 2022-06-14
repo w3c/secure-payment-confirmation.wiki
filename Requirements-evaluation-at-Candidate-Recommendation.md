@@ -114,9 +114,9 @@ As part of preparing to advance [Secure Payment Confirmation](https://w3c.github
 
 ## Requirements Still to Satisfy in Version 1
 
-* The API should not make it impossible for the user to communicate to the relying party to forget [SPC Credential Identifiers](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md#dfn-credential-id). This might happen in a variety of ways (e.g., forget this authenticator and all associated instruments; forget any authenticators associated with this instrument, etc.). See [issue 172](https://github.com/w3c/secure-payment-confirmation/issues/172).
-
 ### Lifecycle Management
+
+* The API should not make it impossible for the user to communicate to the relying party to forget [SPC Credential Identifiers](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md#dfn-credential-id). This might happen in a variety of ways (e.g., forget this authenticator and all associated instruments; forget any authenticators associated with this instrument, etc.). See [issue 172](https://github.com/w3c/secure-payment-confirmation/issues/172).
 
 ## Requirements Not Expected to be Satisfied in Version 1
 
