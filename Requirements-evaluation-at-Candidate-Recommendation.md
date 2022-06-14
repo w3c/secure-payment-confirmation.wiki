@@ -1,6 +1,6 @@
 As part of preparing to advance SPC to Candidate Recommendation, we evaluate here how the specification fulfills (or does not) our [requirements](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md). Questions? public-payments-wg@w3.org.
 
-## Requirements
+## Satisfied Requirements
 
 ### Feature Detection
 
@@ -106,3 +106,5 @@ party a preference to use (or not use) any of the supported levels of user inter
 
 * FIDO credentials should be usable for SPC activities and vice-versa, but the user agent must clearly communicate to the user how credentials are being used. See [issue 79](https://github.com/w3c/secure-payment-confirmation/issues/79) and  [issue 39](https://github.com/w3c/secure-payment-confirmation/issues/39).
 * SPC should support both platform and roaming authenticators. See [issue 31](https://github.com/w3c/secure-payment-confirmation/issues/31) on discoverable credentials and [issue 12](https://github.com/w3c/secure-payment-confirmation/issues/12) on roaming authenticator behaviors.
+
+## Unsatisfied Requirements
