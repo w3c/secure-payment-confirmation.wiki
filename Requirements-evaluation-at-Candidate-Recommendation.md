@@ -1,4 +1,4 @@
-As part of preparing to advance SPC to Candidate Recommendation, we evaluate here how the specification fulfills (or does not) our [requirements](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md). Questions? public-payments-wg@w3.org.
+As part of preparing to advance [Secure Payment Confirmation](https://w3c.github.io/secure-payment-confirmation/) to [Candidate Recommendation](https://www.w3.org/2021/Process-20211102/#transition-cr), we evaluate here how the specification fulfills (or does not) our [requirements](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md). Questions? public-payments-wg@w3.org.
 
 ## Satisfied Requirements
 
