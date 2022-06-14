@@ -20,7 +20,7 @@ As part of preparing to advance [Secure Payment Confirmation](https://w3c.github
 * It must be possible to do an [SPC Registration](#dfn-spc-registration) outside of a transaction.
 * It must be possible to do an [SPC Registration](#dfn-spc-registration) following a prior (non-SPC) authentication during a transaction. This registration should not prevent timely completion of the transaction.
 * It is not a requirement that the relying party be able to do an [SPC Registration](#dfn-spc-registration) in a third-party context. However, it could improve common payment flows if the relying party could register from a cross-origin iframe.
-* It must be possible to do an [SPC Registration](#dfn-spc-registration) from a payment handler.
+   * SPC supports registration from a cross-origin iframe.
 
 #### Instrument Information at Registration
 
@@ -117,3 +117,7 @@ party a preference to use (or not use) any of the supported levels of user inter
 
 * It must be possible to call SPC from a payment handler.
    * Due to the initial implementation via Payment Request API, it is not possible to call SPC from a payment handler. However, there are very few deployed payment handlers, so the priority of this requirement is very low.
+
+### Registration
+* It must be possible to do an [SPC Registration](#dfn-spc-registration) from a payment handler.
+   * See note above on payment handlers.
