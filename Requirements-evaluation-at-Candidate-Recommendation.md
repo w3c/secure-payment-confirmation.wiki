@@ -9,7 +9,7 @@ As part of preparing to advance [Secure Payment Confirmation](https://w3c.github
 
 ### Web Context Support
 
-* It must be possible to call SPC from a Web site or a payment handler. Note: This implies changes to the Payment Handler API are likely.
+* It must be possible to call SPC from a Web site.
 * Because many checkout experiences are offered through iframes, it must be possible to call SPC from an iframe. SPC usage within an iframe must be enabled through a permission policy. See [issue 68](https://github.com/w3c/secure-payment-confirmation/issues/68).
 
 ### Registration
@@ -109,3 +109,8 @@ party a preference to use (or not use) any of the supported levels of user inter
 * SPC should support both platform and roaming authenticators. See [issue 31](https://github.com/w3c/secure-payment-confirmation/issues/31) on discoverable credentials and [issue 12](https://github.com/w3c/secure-payment-confirmation/issues/12) on roaming authenticator behaviors.
 
 ## Unsatisfied Requirements
+
+### Web Context Support
+
+* It must be possible to call SPC from a payment handler.
+   * Due to the initial implementation via Payment Request API, it is not possible to call SPC from a payment handler. However, there are very few deployed payment handlers, so the priority of this requirement is very low.
