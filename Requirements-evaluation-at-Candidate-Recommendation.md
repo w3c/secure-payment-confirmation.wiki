@@ -129,6 +129,8 @@ As part of preparing to advance [Secure Payment Confirmation](https://w3c.github
 * It must be possible to do an [SPC Registration](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md#dfn-spc-registration) from a payment handler.
    * See note above on payment handlers.
 
+### Payment Confirmation
+
 #### Payment Confirmation User Experience
 * The payment confirmation user experience should include the title and favicon of the page where it was called. See [issue 48](https://github.com/w3c/secure-payment-confirmation/issues/48) on merchant information display.
 
