@@ -6,7 +6,7 @@ W3C Process requirements to advance to CR are described in [section 6.3.7](https
 
 Process: "must show that the specification has met all [Working Group](https://www.w3.org/2021/Process-20211102/#GroupsWG) requirements, or explain why the requirements have changed or been deferred."
 
-See the [SPC Requirements Evaluation at Candidate Recommendation](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Requirements-Evaluation-at-Candidate-Recommendation)
+See the [SPC Requirements Evaluation at Candidate Recommendation](https://github.com/w3c/secure-payment-confirmation/wiki/SPC-Requirements-Evaluation-at-Candidate-Recommendation).
 
 ## Dependencies
 
