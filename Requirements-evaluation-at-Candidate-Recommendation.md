@@ -1,1 +1,1 @@
-As part of preparing to advance SPC to Candidate Recommendation, we evaluate here how the specification fulfills (or does not) our [https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md|requirements].
+As part of preparing to advance SPC to Candidate Recommendation, we evaluate here how the specification fulfills (or does not) our [requirements](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md).
