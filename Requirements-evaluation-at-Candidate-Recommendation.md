@@ -10,7 +10,10 @@ As part of preparing to advance [Secure Payment Confirmation](https://w3c.github
 ### Web Context Support
 
 * It must be possible to call SPC from a Web site.
-* Because many checkout experiences are offered through iframes, it must be possible to call SPC from an iframe. SPC usage within an iframe must be enabled through a permission policy. See [issue 68](https://github.com/w3c/secure-payment-confirmation/issues/68).
+* Because many checkout experiences are offered through iframes, it must be possible to call SPC from an iframe. 
+   * Both registration and authentication are possible in iframes, including cross-origin iframes.
+* SPC usage within an iframe must be enabled through a permission policy.
+   * SPC uses the ['payment' policy identifier string from Payment Request](https://w3c.github.io/secure-payment-confirmation/#sctn-permissions-policy)
 
 ### Registration
 
