@@ -22,6 +22,10 @@ The WPWG has not found it necessary to liase with the Web Application Security W
 
 ## Implementation
 
+### Standardized Payment Method Identifier
+
+TODO: Update Payment Method Identifiers to include "secure-payment-confirmation".
+
 ### Experience
 
 Process: "must document how [adequate implementation experience](https://www.w3.org/2021/Process-20211102/#adequate-implementation) will be demonstrated"
