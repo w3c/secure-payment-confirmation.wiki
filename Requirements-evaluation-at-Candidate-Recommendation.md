@@ -5,6 +5,7 @@ As part of preparing to advance [Secure Payment Confirmation](https://w3c.github
 ### Feature Detection
 
 * It must be possible to determine through JavaScript feature detection whether a user agent supports SPC.
+** Achieved via canMakePayment for the payment method identifier 'secure-payment-confirmation'.
 
 ### Web Context Support
 
