@@ -24,20 +24,20 @@ As part of preparing to advance [Secure Payment Confirmation](https://w3c.github
 
 #### Instrument Information at Registration
 
-* The Relying Party must not be required to provide definitive
-  information about a specific instrument at registration time. In other
-  words, the API supports dynamic binding to a specific instrument at
-  authentication time. This feature renders unnecessary additional
-  functionality to update browser-stored instrument information.
-* It is not a requirement that instrument information be stored in the
-  browser as part of an [SPC Registration](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md#dfn-spc-registration).
+* The Relying Party must not be required to provide definitive information about a specific instrument at registration time. In other words, the API supports dynamic binding to a specific instrument at authentication time. This feature renders unnecessary additional functionality to update browser-stored instrument information.
+   * [SPC registration](https://w3c.github.io/secure-payment-confirmation/#sctn-registration) uses a [payment extension](https://w3c.github.io/secure-payment-confirmation/#dom-authenticationextensionsclientinputs-payment) that includes an instrument member that is only used at authentication, not registration. 
+* It is not a requirement that instrument information be stored in the browser as part of an [SPC Registration](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md#dfn-spc-registration).
+   * SPC does not require instrument information to be stored in the browser at registration.
 * The protocol should support multiple ways of accessing the instrument display information, including browser storage and authenticator storage.
+   * Instrument display information is passed as input to the API at authentication time.
 
 #### Registration User Experience
 
-* Each browser should natively support an [SPC Registration](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md#dfn-spc-registration)  user experience.
+* Each browser should natively support an [SPC Registration](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md#dfn-spc-registration) user experience.
 * The user agent should [require and consume at least one transient user activation](https://html.spec.whatwg.org/multipage/interaction.html#activation-consuming-api) in order to display an SPC registration user experience.
+   * SPC consumes a transient user activation at registration.
 * The party that invokes SPC registration must be able to specify a timeout for the registration user experience.
+   * The [SecurePaymentConfirmationRequest](https://w3c.github.io/secure-payment-confirmation/#sctn-securepaymentconfirmationrequest-dictionary) dictionary includes a timeout member.
 
 
 ### Payment Confirmation
