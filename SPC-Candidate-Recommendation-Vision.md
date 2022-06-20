@@ -33,7 +33,7 @@ Process: "must document how [adequate implementation experience](https://www.w3.
 * Chrome implementation (MacOS, Windows; anticipate Android once discoverable credentials are supported on that platform).
 * Pilots (Stripe, Adyen/Airbnb, Modirum)
 
-TODO: Determine whether we have a second browser implementation.
+TODO: Determine whether we need a second browser implementation.
 
 ### Test Suite
 
