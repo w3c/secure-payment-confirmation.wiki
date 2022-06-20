@@ -102,6 +102,8 @@ In addition, because SPC depends heavily on Web Authentication / FIDO, there hav
 * We anticipate an ECMAScript-level solution in the long term. In the short term, we have proposed as a backwards-compatible solution for displayable strings: each one is defined as a union of String and a Localizable (WebIDL) structure. Whether the Working Group publishes the Localizable structure definition in SPC or the I18N WG publishes a standalone specification that may be referenced by various Working Groups has yet to be determined.
 * We are awaiting replies from the I18N Working Group (who are themselves consulting with the TAG and others).
 
+TODO: Determine path in v1 related to localization (e.g,. in-spec solution or independent spec solution by reference)
+
 #### Security
 
 * [Issue 14](https://github.com/w3c/security-request/issues/14) raised 7 September 2021; no responses so far.
