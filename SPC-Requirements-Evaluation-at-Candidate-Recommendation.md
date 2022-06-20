@@ -1,5 +1,10 @@
 As part of preparing to advance [Secure Payment Confirmation](https://w3c.github.io/secure-payment-confirmation/) to [Candidate Recommendation](https://www.w3.org/2021/Process-20211102/#transition-cr), we evaluate here how the specification fulfills (or does not) our [requirements](https://github.com/w3c/secure-payment-confirmation/blob/main/requirements.md). Questions? public-payments-wg@w3.org.
 
+Proposed Timeline:
+* 18 August: WPWG call to discuss going to CR
+* 18 August: Start Call for Consensus until 5 September
+* 12 September: WPWG meeting starts at TPAC
+
 ## Satisfied Requirements
 
 ### Feature Detection
