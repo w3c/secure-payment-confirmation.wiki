@@ -2,6 +2,12 @@ Status: This is a vision for Secure Payment Confirmation (SPC) at Candidate Reco
 
 W3C Process requirements to advance to CR are described in [section 6.3.7](https://www.w3.org/2021/Process-20211102/#transition-cr) of the W3C Process Document.
 
+Proposed Timeline:
+* 18 August: WPWG call to discuss going to CR
+* 18 August: Start Call for Consensus until 5 September
+* 12 September: WPWG meeting starts at TPAC
+* Post-TPAC: Request to advance to CR
+
 ## Requirements
 
 Process: "must show that the specification has met all [Working Group](https://www.w3.org/2021/Process-20211102/#GroupsWG) requirements, or explain why the requirements have changed or been deferred."
