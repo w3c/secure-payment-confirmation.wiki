@@ -45,8 +45,6 @@ TODO: Determine whether we need a second browser implementation.
 
 * [SPC test suite](https://wpt.fyi/results/secure-payment-confirmation?label=master&label=experimental&aligned)
 
-TODO: Determine test suite plan.
-
 ### Features at Risk
 
 TODO: Identify any at CR.
