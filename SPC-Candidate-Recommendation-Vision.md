@@ -62,7 +62,7 @@ The specification has been reviewed (at least) by:
 
 #### Before Version 1
 
-TODO: Track remaining [open issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+-label%3A%22after-v1%22) not covered below under Wide Review. In particular: 172, 184, and 187.
+TODO: Track remaining [open issues](https://github.com/w3c/secure-payment-confirmation/issues?q=is%3Aissue+is%3Aopen+-label%3A%22after-v1%22) not covered below under Wide Review.
 
 #### After Version 1
 
