@@ -4,7 +4,8 @@ W3C Process requirements to advance to CR are described in [section 6.3.7](https
 
 Proposed Timeline:
 
-* Seek renewed Horizontal Group signoff until 16 September. Can discuss any big issues with groups during TPAC.
+* 12 August: [Request horizontal review](https://lists.w3.org/Archives/Public/public-payments-wg/2022Aug/0009.html) of significant changes since FPWD.
+* TPAC: Discuss any important new horizontal review issues.
 * Post-TPAC: Do process of going to CR: CfC, etc.
 
 ## Requirements
@@ -38,7 +39,10 @@ Process: "must document how [adequate implementation experience](https://www.w3.
 * Chrome implementation (MacOS, Windows; anticipate Android once discoverable credentials are supported on that platform).
 * Pilots (Stripe, Adyen/Airbnb, Modirum)
 
-TODO: Determine whether we need a second browser implementation.
+At the current time:
+
+* We expect to request to advance to Candidate Recommendation without a second implementation (permitted by W3C process).
+* We expect to remain in Candidate Recommendation until we have a second browser implementation.
 
 ### Test Suite
 
@@ -46,7 +50,7 @@ TODO: Determine whether we need a second browser implementation.
 
 ### Features at Risk
 
-TODO: Identify any at CR.
+* We currently have not identified any features at risk.
 
 ## Wide Review
 
