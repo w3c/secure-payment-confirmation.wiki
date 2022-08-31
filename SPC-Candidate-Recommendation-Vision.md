@@ -62,6 +62,8 @@ The specification has been reviewed (at least) by:
 * Payment Service Providers (Adyen, Stripe, Modirum)
 * Other standards bodies (EMVCo)
 
+In August 2022 we sent [notice to horizontal groups](https://lists.w3.org/Archives/Public/public-payments-wg/2022Aug/0009.html) that SPC is approaching Candidate Recommendation and solicited additional reviews.
+
 ### General Issues
 
 #### Before Version 1
