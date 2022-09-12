@@ -36,7 +36,7 @@ TODO: Update Payment Method Identifiers to include "secure-payment-confirmation"
 
 Process: "must document how [adequate implementation experience](https://www.w3.org/2021/Process-20211102/#adequate-implementation) will be demonstrated"
 
-* Chrome implementation (MacOS, Windows; anticipate Android once discoverable credentials are supported on that platform).
+* Chrome implementation (MacOS, Windows; Android Canary, and anticipating release to stable this year).
 * Pilots (Stripe, Adyen/Airbnb, Modirum)
 
 At the current time:
